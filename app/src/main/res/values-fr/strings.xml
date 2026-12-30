@@ -52,6 +52,7 @@
     <string name="settings_search_files_desc">Choisissez des dossiers à rechercher par nom de fichier. Indexés uniquement en mémoire, jamais enregistrés</string>
     <plurals name="settings_search_files_folders_count">
         <item quantity="one">%1$d dossier indexé à l\'ouverture de la recherche</item>
+        <item quantity="many">%1$d de dossiers indexés à l\'ouverture de la recherche</item>
         <item quantity="other">%1$d dossiers indexés à l\'ouverture de la recherche</item>
     </plurals>
     <string name="settings_search_files_sheet_desc">Choisissez les dossiers à inclure dans la recherche. Les noms de fichiers de tout format sont indexés uniquement en mémoire pendant que la recherche est ouverte et ne sont jamais enregistrés sur le disque. Android 11+ empêche de choisir directement la racine du stockage interne ou le dossier Download principal.</string>
@@ -69,6 +70,7 @@
     <string name="settings_manage_favorites">Gérer et réorganiser les favoris</string>
     <plurals name="settings_favorites_count">
         <item quantity="one">%1$d élément sur l\'accueil</item>
+        <item quantity="many">%1$d d\'éléments sur l\'accueil</item>
         <item quantity="other">%1$d éléments sur l\'accueil</item>
     </plurals>
     <string name="settings_favorites_display_mode">Affichage des favoris</string>
@@ -145,6 +147,7 @@
     <string name="settings_hidden_apps_none">Aucune. Appui long sur une application pour la masquer</string>
     <plurals name="settings_hidden_apps_count">
         <item quantity="one">%1$d application masquée de la liste</item>
+        <item quantity="many">%1$d d\'applications masquées de la liste</item>
         <item quantity="other">%1$d applications masquées de la liste</item>
     </plurals>
     <string name="settings_hidden_apps_desc">Les applications masquées n\'apparaissent ni dans la liste ni dans les installations récentes. Pour en ouvrir une, recherchez son nom complet. Les favoris épinglés restent sur l\'accueil. Touchez-en une pour la réafficher.</string>
@@ -167,6 +170,7 @@
     <string name="notif_badge_style_dot_desc">Affiche un point discret sans indiquer le nombre</string>
     <plurals name="notification_preview_count">
         <item quantity="one">%1$d notification</item>
+        <item quantity="many">%1$d de notifications</item>
         <item quantity="other">%1$d notifications</item>
     </plurals>
     <string name="settings_bottom_bar">Barre du bas sur l\'accueil</string>
@@ -398,6 +402,7 @@
     <string name="toast_notif_action_unavailable">Action de notification indisponible</string>
     <plurals name="inline_notif_more">
         <item quantity="one">+%1$d autre</item>
+        <item quantity="many">+%1$d d\'autres</item>
         <item quantity="other">+%1$d autres</item>
     </plurals>
 
@@ -431,6 +436,7 @@
     <string name="settings_quick_chips_title">Barre d\'actions</string>
     <plurals name="settings_quick_chips_on_summary">
         <item quantity="one">Activée · %1$d élément</item>
+        <item quantity="many">Activée · %1$d d\'éléments</item>
         <item quantity="other">Activée · %1$d éléments</item>
     </plurals>
     <string name="settings_calendar_access">Accès à Google Agenda</string>
@@ -446,6 +452,7 @@
     <string name="settings_calendars_partial">%1$d agendas affichés sur %2$d</string>
     <plurals name="settings_calendars_all">
         <item quantity="one">%1$d agenda affiché</item>
+        <item quantity="many">Les %1$d d\'agendas</item>
         <item quantity="other">Les %1$d agendas</item>
     </plurals>
     <string name="settings_enable_notif_access_hub_desc">Nécessaire pour Spotify, les pastilles et le centre de notifications</string>
@@ -458,6 +465,7 @@
     <string name="settings_widget_carousel_empty">Aucun · Toucher pour ajouter des widgets Android</string>
     <plurals name="settings_widget_carousel_summary">
         <item quantity="one">%1$d widget · %2$s</item>
+        <item quantity="many">%1$d de widgets · %2$s</item>
         <item quantity="other">%1$d widgets · %2$s</item>
     </plurals>
     <string name="edit_widgets_title">Widgets de l\'accueil</string>
@@ -507,10 +515,12 @@
     <string name="folder_search_apps_hint">Filtrer les applications…</string>
     <plurals name="folder_apps_count">
         <item quantity="one">%1$d application</item>
+        <item quantity="many">%1$d d\'applications</item>
         <item quantity="other">%1$d applications</item>
     </plurals>
     <plurals name="folder_items_count">
         <item quantity="one">%1$d élément</item>
+        <item quantity="many">%1$d d\'éléments</item>
         <item quantity="other">%1$d éléments</item>
     </plurals>
     <string name="shortcut_subtitle_tag">Raccourci</string>
@@ -536,6 +546,7 @@
     <string name="backup_restore_done">Configuration restaurée</string>
     <plurals name="backup_restore_done_skipped">
         <item quantity="one">Configuration restaurée. %d application non installée a été ignorée.</item>
+        <item quantity="many">Configuration restaurée. %d d\'applications non installées ont été ignorées.</item>
         <item quantity="other">Configuration restaurée. %d applications non installées ont été ignorées.</item>
     </plurals>
     <string name="backup_restore_failed">Impossible de restaurer la configuration</string>
@@ -736,6 +747,7 @@
     <string name="settings_mindful_delay_apps_none">Aucune sélectionnée</string>
     <plurals name="settings_mindful_delay_apps_count">
         <item quantity="one">%1$d appli</item>
+        <item quantity="many">%1$d d\'applis</item>
         <item quantity="other">%1$d applis</item>
     </plurals>
     <string name="mindful_delay_picker_title">Applis avec pause consciente</string>
@@ -799,14 +811,17 @@
     <string name="settings_muted_hub_apps_unmute">Réafficher</string>
     <plurals name="settings_widgets_page_count">
         <item quantity="one">%d widget</item>
+        <item quantity="many">%d de widgets</item>
         <item quantity="other">%d widgets</item>
     </plurals>
     <plurals name="settings_customized_apps_count">
         <item quantity="one">%d appli</item>
+        <item quantity="many">%d d\'applis</item>
         <item quantity="other">%d applis</item>
     </plurals>
     <plurals name="settings_muted_hub_apps_count">
         <item quantity="one">%d appli</item>
+        <item quantity="many">%d d\'applis</item>
         <item quantity="other">%d applis</item>
     </plurals>
     <!-- Extra words Settings search finds a row by, comma-separated. Never shown. -->
