@@ -60,7 +60,7 @@
     <string name="settings_search_files_add_folder">Ajouter un dossier</string>
     <string name="settings_search_files_access_lost">Accès retiré : supprimez puis ajoutez à nouveau ce dossier</string>
     <string name="settings_search_files_add_failed">Impossible d\'accorder l\'accès à ce dossier</string>
-    <string name="search_calculator_tap_to_copy">Toucher pour copier le résultat</string>
+    <string name="search_calculator_tap_to_copy">Touchez pour copier le résultat</string>
     <string name="search_calculator_copied">Résultat copié</string>
 
     <string name="edit_favorites_title">Gérer les favoris</string>
@@ -155,7 +155,7 @@
     <string name="private_unlock">Déverrouiller l\'espace privé</string>
     <string name="private_lock">Verrouiller l\'espace privé</string>
     <string name="private_lock_short">Verrouiller</string>
-    <string name="private_tap_to_unlock">Toucher pour déverrouiller</string>
+    <string name="private_tap_to_unlock">Touchez pour déverrouiller</string>
     <string name="private_settings">Paramètres de l\'espace privé</string>
     <string name="private_locked_state">Verrouillé</string>
     <string name="private_unlocked_state">Déverrouillé</string>
@@ -348,7 +348,7 @@
     <string name="todo_schedule_time_label">Heure</string>
     <string name="todo_schedule_duration_label">Durée</string>
     <string name="todo_add_to_google_calendar">Ajouter à Google Agenda</string>
-    <string name="todo_open_calendar_save">Créer dans l\'agenda</string>
+    <string name="todo_open_calendar_save">Créer</string>
     <string name="action_delete">Supprimer</string>
     <string name="search_add_todo">Ajouter la tâche « %1$s »</string>
     <string name="search_add_todo_no_time">Tâche non planifiée</string>
@@ -371,7 +371,7 @@
     <string name="hub_permission_title">Activer l\'accès aux notifications</string>
     <string name="hub_permission_desc">Accordez l\'accès aux notifications pour que le Hub puisse afficher et fermer les notifications actives</string>
     <string name="hub_open_settings">Ouvrir les paramètres</string>
-    <string name="hub_muted_apps">Masquées dans le Hub (toucher pour réactiver)</string>
+    <string name="hub_muted_apps">Masquées dans le Hub (touchez pour réactiver)</string>
     <string name="hub_mute_toast">%1$s masquée dans le Hub</string>
     <string name="hub_mute_app">Masquer %1$s</string>
     <string name="hub_time_now">à l\'instant</string>
@@ -441,7 +441,7 @@
     </plurals>
     <string name="settings_calendar_access">Accès à Google Agenda</string>
     <string name="settings_calendar_granted">Connecté (lecture seule)</string>
-    <string name="settings_calendar_not_granted">Toucher pour afficher les événements Google Agenda dans MAINTENANT et Planning</string>
+    <string name="settings_calendar_not_granted">Touchez pour afficher les événements Google Agenda dans MAINTENANT et Planning</string>
     <string name="settings_calendars_title">Agendas affichés</string>
     <string name="settings_calendars_desc">Choisir les agendas visibles dans MAINTENANT et Planning</string>
     <string name="settings_calendars_empty">Aucun agenda visible sur cet appareil</string>
@@ -462,7 +462,7 @@
 
     <!-- Home Widget Carousel -->
     <string name="settings_widget_carousel">Carrousel de widgets</string>
-    <string name="settings_widget_carousel_empty">Aucun · Toucher pour ajouter des widgets Android</string>
+    <string name="settings_widget_carousel_empty">Aucun · Touchez pour ajouter des widgets Android</string>
     <plurals name="settings_widget_carousel_summary">
         <item quantity="one">%1$d widget · %2$s</item>
         <item quantity="many">%1$d de widgets · %2$s</item>
@@ -609,7 +609,7 @@
     <string name="settings_subsection_screen">Affichage</string>
     <string name="settings_subsection_search">Recherche</string>
     <string name="settings_show_favorites_on_home">Afficher les favoris sur l\'accueil</string>
-    <string name="settings_show_favorites_on_home_desc">Masque les favoris, dossiers et raccourcis de l\'accueil ; ils restent accessibles dans la liste</string>
+    <string name="settings_show_favorites_on_home_desc">Désactivez pour masquer les favoris, dossiers et raccourcis de l\'accueil ; ils restent accessibles dans la liste</string>
     <string name="settings_drawer_folders">Dossiers dans la liste</string>
     <string name="drawer_folders_sorted">Triés avec les applications</string>
     <string name="drawer_folders_sorted_desc">Chaque dossier est classé dans la liste A–Z à son nom</string>
@@ -689,8 +689,8 @@
     <string name="assistant_provider_other_app">Application personnalisée</string>
     <string name="search_timer_start">Minuteur %1$s</string>
     <string name="search_alarm_set">Alarme %1$s</string>
-    <string name="search_clock_tap_to_start">Toucher pour démarrer le minuteur</string>
-    <string name="search_clock_tap_to_set">Toucher pour régler l\'alarme</string>
+    <string name="search_clock_tap_to_start">Touchez pour démarrer le minuteur</string>
+    <string name="search_clock_tap_to_set">Touchez pour régler l\'alarme</string>
     <string name="toast_timer_started">Minuteur démarré : %1$s</string>
     <string name="toast_alarm_set">Alarme réglée à %1$s</string>
     <string name="toast_clock_app_not_found">Aucune application d\'horloge trouvée</string>
@@ -742,7 +742,7 @@
     <string name="settings_mindful_delay">Pause avant ouverture</string>
     <string name="settings_mindful_delay_desc">Affiche une courte pause avant d\'ouvrir les applications sélectionnées</string>
     <string name="settings_mindful_delay_duration">Durée de la pause</string>
-    <string name="settings_mindful_delay_duration_value">%1$ds</string>
+    <string name="settings_mindful_delay_duration_value">%1$d s</string>
     <string name="settings_mindful_delay_apps">Applications sélectionnées</string>
     <string name="settings_mindful_delay_apps_none">Aucune sélectionnée</string>
     <plurals name="settings_mindful_delay_apps_count">
@@ -750,8 +750,8 @@
         <item quantity="many">%1$d d\'applications</item>
         <item quantity="other">%1$d applications</item>
     </plurals>
-    <string name="mindful_delay_picker_title">Applications avec pause avant ouverture</string>
-    <string name="mindful_delay_opening_in">Ouverture dans %1$ds</string>
+    <string name="mindful_delay_picker_title">Applications</string>
+    <string name="mindful_delay_opening_in">Ouverture dans %1$d s</string>
     <string name="mindful_delay_open_anyway">Ouvrir quand même</string>
     <string name="mindful_delay_add">Ajouter une pause avant ouverture</string>
     <string name="mindful_delay_remove">Retirer la pause avant ouverture</string>
