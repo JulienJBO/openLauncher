@@ -580,7 +580,7 @@
     <string name="settings_category_gestures_desc">Balayages, double appui, bouton rapide, barre d\'actions, barre du bas</string>
     <string name="settings_category_app_list_desc">Applications masquées, affichage, index alphabétique</string>
     <string name="settings_category_search_desc">Web, assistant, contacts, fichiers</string>
-    <string name="settings_category_notifications_desc">Pastilles, notifications dépliables, pause avant ouverture</string>
+    <string name="settings_category_notifications_desc">Pastilles, notifications dépliables, délai de réflexion</string>
     <string name="settings_category_standby_desc">Économiseur d\'écran pendant la charge, avec horloge et planning</string>
     <string name="settings_subsection_folders">Dossiers</string>
     <string name="settings_subsection_header">Horloge et météo</string>
@@ -739,9 +739,9 @@
     <string name="sort_favorites_empty_hint">Touchez « Ajouter des applis » ou « + Dossier » ci-dessous pour composer l\'accueil.</string>
 
     <string name="settings_section_focus">Concentration</string>
-    <string name="settings_mindful_delay">Pause avant ouverture</string>
-    <string name="settings_mindful_delay_desc">Affiche une courte pause avant d\'ouvrir les applications sélectionnées</string>
-    <string name="settings_mindful_delay_duration">Durée de la pause</string>
+    <string name="settings_mindful_delay">Délai de réflexion avant ouverture</string>
+    <string name="settings_mindful_delay_desc">Affiche un compte à rebours avant d\'ouvrir les applications sélectionnées</string>
+    <string name="settings_mindful_delay_duration">Durée du délai</string>
     <string name="settings_mindful_delay_duration_value">%1$d s</string>
     <string name="settings_mindful_delay_apps">Applications sélectionnées</string>
     <string name="settings_mindful_delay_apps_none">Aucune sélectionnée</string>
@@ -753,8 +753,8 @@
     <string name="mindful_delay_picker_title">Applications</string>
     <string name="mindful_delay_opening_in">Ouverture dans %1$d s</string>
     <string name="mindful_delay_open_anyway">Ouvrir quand même</string>
-    <string name="mindful_delay_add">Ajouter une pause avant ouverture</string>
-    <string name="mindful_delay_remove">Retirer la pause avant ouverture</string>
+    <string name="mindful_delay_add">Ajouter un délai de réflexion</string>
+    <string name="mindful_delay_remove">Retirer le délai de réflexion</string>
     <string name="settings_subsection_wide">Écrans larges</string>
     <string name="settings_allow_rotation">Autoriser la rotation de l\'accueil</string>
     <string name="settings_allow_rotation_desc">Faire pivoter l\'accueil lorsque l\'appareil tourne ; activé par défaut sur les tablettes</string>
